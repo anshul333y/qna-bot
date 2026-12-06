@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3007:8501"
+    env_file:
+      - .env
+    restart: unless-stopped
