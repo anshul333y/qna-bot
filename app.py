@@ -7,7 +7,6 @@ load_dotenv()
 model = init_chat_model("google_genai:gemini-3.5-flash-lite")
 
 st.set_page_config(page_title="AI Q&A Assistant", page_icon="💬", layout="centered")
-
 st.title("💬 AI Q&A Assistant")
 st.caption(
     "Ask a question and get an answer powered by Gemini, LangChain and Streamlit."
@@ -31,9 +30,7 @@ if query:
     st.session_state.messages.append({"role": "user", "content": query})
     st.chat_message("user").markdown(query)
 
-    # Generate AI response
+    # Generate AI response, Append and display ai message
     response = model.invoke(st.session_state.messages)
-
-    # Append and display ai message
-    st.chat_message("assistant").markdown(response.text)
     st.session_state.messages.append({"role": "assistant", "content": response.text})
+    st.chat_message("assistant").markdown(response.text)
