@@ -6,3 +6,5 @@ services:
     env_file:
       - .env
     restart: unless-stopped
+    image: qna-bot
+    container_name: qna-bot
