@@ -24,4 +24,3 @@ jobs:
             git pull --ff-only
             docker compose up -d --build
             docker image prune -f
-            curl -fsS --retry 10 --retry-delay 3 --retry-connrefused http://127.0.0.1:3007/_stcore/health

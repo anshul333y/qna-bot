@@ -24,9 +24,7 @@ model = init_chat_model("groq:openai/gpt-oss-120b", streaming=True)
 
 st.set_page_config(page_title="AI Q&A Assistant", page_icon="💬", layout="centered")
 st.title("💬 AI Q&A Assistant")
-st.caption(
-    "Ask a question and get an answer powered by Gemini, LangChain and Streamlit."
-)
+st.caption("Ask a question and get an answer powered by Groq, LangChain and Streamlit.")
 
 # 1. Initialize session state
 if "memory" not in st.session_state:
