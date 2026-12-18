@@ -4,3 +4,7 @@ langchain
 langchain-google-genai
 
 streamlit
+
+langchain-groq
+langchain-tavily
+langgraph
